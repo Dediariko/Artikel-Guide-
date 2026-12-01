@@ -43,9 +43,22 @@ Panduan yang komprehensif dan tuntas berarti: **sesudah membaca artikel ini, pem
 
 ## 5. Media pendukung
 
-- Mengikuti `standar-media-pendukung-ilustrasi.md`: **ilustrasi saja cukup** — realistis seperti asli, berlabel "Ilustrasi" saja, tanpa menyebut sumber referensi, isinya fakta terverifikasi.
+- Mengikuti `standar-media-pendukung-ilustrasi.md` untuk media pendukung umum. **Untuk langkah-langkah bernomor, yang berlaku adalah aturan tangkapan asli yang diedit di bawah ini** — bukan ilustrasi yang digambar.
 - **Satu ilustrasi per langkah — setiap langkah bernomor mendapat satu ilustrasi** (putusan pemilik 1 Des 2026 ~18:01: "Jika panduan step by step, berarti setiap step ada satu screenshot"). Panduan 8 langkah berarti 8 ilustrasi — bukan hanya 3–5 untuk langkah kunci.
 - Ilustrasi diletakkan di langkah yang digambarkannya, dengan caption satu kalimat yang menjelaskan apa yang ditunjukkan.
+
+### 5.1 Tangkapan layar asli yang diedit — ATURAN BAKU (putusan pemilik 1 Des 2026 ~23:40)
+
+Pilot: "Cara Daftar Google Search Console: 7 Langkah Anti Gagal" (post 53641) — 7 tangkapan edit, light re-verifikasi QC lane 4 LOLOS 0 (1 Des ~23:37). Dinilai sempurna oleh pemilik, lalu ditetapkan sebagai aturan baku.
+
+- Media tiap langkah adalah **tangkapan layar ASLI dari internet** tentang topik yang sama (situs tutorial pihak ketiga — halaman bantuan resmi sering tidak memuat tangkapan layar), yang **diedit** sesuai kebutuhan kita. BUKAN gambar mockup yang digambar, BUKAN tangkapan dari akun kita sendiri.
+- **Jangan dipotong atau ditutupi.** Domain dan email orang lain di dalam tangkapan **diganti** dengan milik perusahaan kita: domain `garuda.website`, email `dediariko1@gmail.com` (baris akun kedua memakai `dediariko@gmail.com` bila ada dua baris — jangan membuat alamat buatan di domain kita).
+- **Kode/token milik orang lain diganti token contoh yang jelas** (mis. `google-site-verification=CONTOH-TOKEN-ANDA`) — jangan pernah menampilkan kode asli orang lain seolah-olah milik kita.
+- **Jangan membuat alamat/email buatan** di domain perusahaan; nama persona contoh dari sumber (mis. "Camille Walsh", "Example App") boleh dipertahankan karena itu persona contoh, bukan orang nyata.
+- Satu tangkapan per langkah bernomor; alt diawali **"Tangkapan:"** (bukan "Ilustrasi:"), caption deskriptif satu kalimat, tanpa menyebut sumber.
+- **Verifikasi sebelum ditunjukkan ke pemilik:** induk melihat tiap gambar penuh + crop perbesaran 3× pada setiap teks yang diedit dan membacanya — teks hasil edit harus terbaca tepat satu kali, tanpa sisa huruf lama. Ukuran WebP <102.400 B; jejak AI 0 (pemindaian byte independen).
+- **Kejujuran yang wajib diungkap:** angka latar di tangkapan (tanggal, jumlah halaman, data tabel) adalah milik situs sumber, bukan data kita; serpihan UI sumber di pinggiran gambar adalah bawaan tangkapan sumber. Bila satu tangkapan tidak bisa diedit bersih, perbaiki ulang — jangan serahkan hasil cacat.
+- Media dibuat paralel dengan penulisan draf + masa tunggu gate (aturan baku media paralel); paket instal dan instalasi tetap menunggu gate.
 
 ## 6. Checklist sebelum masuk gate
 
@@ -57,11 +70,12 @@ Panduan yang komprehensif dan tuntas berarti: **sesudah membaca artikel ini, pem
 - [ ] Semua angka, syarat, dan batas terverifikasi ke sumber primer; yang belum terverifikasi ditandai jujur.
 - [ ] Tidak ada kalimat yang dikarang untuk menambal kekosongan fakta.
 - [ ] Aturan paragraf dan awalan lolos (checker + penghitung).
-- [ ] Media mengikuti standar ilustrasi; tiap ilustrasi berlabel "Ilustrasi" dan tanpa sumber.
+- [ ] Media mengikuti aturan tangkapan asli yang diedit (§5.1): tiap tangkapan berlabel "Tangkapan:" di alt, caption deskriptif, tanpa sumber; semua teks hasil edit terverifikasi perbesaran 3×.
 - [ ] Uji "satu halaman cukup" dilakukan dan dicatat hasilnya di brief.
 
 ## 7. Catatan
 
 - Standar ini menjawab permintaan pemilik 1 Des 2026 ~12:37: "Saya ingin artikel yang lebih komprehensif, tuntas dan lengkap dari yang pernah ada di internet."
+- Aturan media tangkapan asli yang diedit (§5.1) ditetapkan 1 Des 2026 ~23:40 sesudah pilot GSC dinilai sempurna oleh pemilik ("nanti jika sudah sempurna akan jadi aturan baku").
 - Panjang artikel mengikuti kelengkapan — tidak ada batas kata. Artikel yang tuntas boleh panjang; yang penting tiap seksi menjawab pertanyaan nyata, bukan mengulang hal yang sama dengan kata berbeda.
 - Bila satu tugas ternyata terlalu besar untuk satu halaman (mis. seluruh proses pendaftaran sampai penarikan dalam satu artikel), pecah menjadi panduan per tugas dan tautkan antar-panduan — jangan memadatkan semuanya sampai tiap langkah kehilangan detail.
