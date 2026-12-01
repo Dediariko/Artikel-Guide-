@@ -2,7 +2,7 @@
 
 **Berlaku:** semua situs — diputuskan pemilik 1 Des 2026 ~17:06–17:08 (room R&D).
 **Status:** BERLAKU.
-**Contoh acuan:** pilot ilustrasi formulir pendaftaran bet365 — `~/workspace/tmp-verif/ilustrasi-contoh-register/ilustrasi-formulir-pendaftaran-bet365.html` (md5 `60e74469ce2685aed1e3b21ae5e45aeb`).
+**Contoh acuan:** pilot ilustrasi formulir pendaftaran bet365 — `~/workspace/tmp-verif/ilustrasi-contoh-register/ilustrasi-formulir-pendaftaran-bet365.html` (md5 `7ad02812fa20e156db2b200cddae75ec`, versi Inggris penuh).
 
 ## 1. Prinsip
 
@@ -11,6 +11,8 @@
 3. **Label "Ilustrasi" saja.** Setiap ilustrasi diberi label **"Ilustrasi"** — cukup satu kata itu. Tanpa tambahan "bukan tangkapan layar" atau "bukan screenshot".
 4. **Tanpa menyebut sumber referensi.** Ilustrasi tidak mencantumkan dari mana referensinya diambil, karena referensi dapat diambil dari mana saja. Daftar referensi hanya disimpan di catatan kerja internal (jejak verifikasi fakta), bukan untuk ditampilkan.
 5. **Isi harus benar.** Teks, label, dan angka di dalam ilustrasi harus sesuai fakta terverifikasi. Tidak ada yang dikarang.
+6. **Satu visual per langkah dalam panduan langkah demi langkah.** Setiap langkah bernomor mendapat satu ilustrasi (putusan pemilik 1 Des 2026 ~18:01). Panduan 8 langkah berarti 8 ilustrasi.
+7. **Warna khas situs.** Ilustrasi memakai warna identitas situsnya (putusan pemilik 1 Des 2026 ~18:11, "Untuk bongda, warna khas biru navy dan teal ya"): **Bongda365 — biru navy `#1C1534` + teal `#14B8A6`** (latar gelap navy, aksen teal; putih dan abu netral tetap; warna bendera atau elemen dunia nyata yang digambar dipertahankan apa adanya). Situs lain mengikuti identitasnya masing-masing — bila belum ditetapkan, tanyakan pemilik sebelum memakai warna aksen baru.
 
 ## 2. Cara membuat
 
@@ -24,8 +26,8 @@
 ## 3. Format dan tampilan
 
 - **Format:** HTML mandiri (HTML + CSS saja, tanpa JavaScript berat) atau gambar WebP. HTML diutamakan untuk tiruan layar: teks tetap tajam dan terbaca di HP.
-- **Label:** strip "Ilustrasi" tampil jelas di atas gambar.
-- **Caption:** satu kalimat yang menjelaskan apa yang ditunjukkan ilustrasi. Caption tidak menyebut sumber.
+- **Label:** strip "Ilustrasi" tampil jelas di atas gambar. Label dan caption mengikuti bahasa artikel: situs berbahasa Indonesia → "Ilustrasi", situs berbahasa Inggris → "Illustration".
+- **Caption:** satu kalimat yang menjelaskan apa yang ditunjukkan ilustrasi, dalam bahasa artikel. Caption tidak menyebut sumber.
 - **Ukuran:** gambar WebP di bawah 100 KB. HTML mandiri tidak dibatasi ukuran berkas, tetapi harus ringan.
 - **Keterbacaan:** teks terbaca di lebar 360 px (HP) maupun desktop, tanpa overflow horizontal.
 

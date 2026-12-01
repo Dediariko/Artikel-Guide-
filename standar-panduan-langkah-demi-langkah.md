@@ -44,7 +44,7 @@ Panduan yang komprehensif dan tuntas berarti: **sesudah membaca artikel ini, pem
 ## 5. Media pendukung
 
 - Mengikuti `standar-media-pendukung-ilustrasi.md`: **ilustrasi saja cukup** — realistis seperti asli, berlabel "Ilustrasi" saja, tanpa menyebut sumber referensi, isinya fakta terverifikasi.
-- **Satu ilustrasi per langkah kunci saja** (3–5 ilustrasi per panduan) — bukan satu gambar per klik. Langkah yang murni teks tidak perlu gambar; tabel langkah bernomor sudah cukup.
+- **Satu ilustrasi per langkah — setiap langkah bernomor mendapat satu ilustrasi** (putusan pemilik 1 Des 2026 ~18:01: "Jika panduan step by step, berarti setiap step ada satu screenshot"). Panduan 8 langkah berarti 8 ilustrasi — bukan hanya 3–5 untuk langkah kunci.
 - Ilustrasi diletakkan di langkah yang digambarkannya, dengan caption satu kalimat yang menjelaskan apa yang ditunjukkan.
 
 ## 6. Checklist sebelum masuk gate
