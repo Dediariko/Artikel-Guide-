@@ -52,13 +52,17 @@ Panduan yang komprehensif dan tuntas berarti: **sesudah membaca artikel ini, pem
 Pilot: "Cara Daftar Google Search Console: 7 Langkah Anti Gagal" (post 53641) — 7 tangkapan edit, light re-verifikasi QC lane 4 LOLOS 0 (1 Des ~23:37). Dinilai sempurna oleh pemilik, lalu ditetapkan sebagai aturan baku.
 
 - Media tiap langkah adalah **tangkapan layar ASLI dari internet** tentang topik yang sama (situs tutorial pihak ketiga — halaman bantuan resmi sering tidak memuat tangkapan layar), yang **diedit** sesuai kebutuhan kita. BUKAN gambar mockup yang digambar, BUKAN tangkapan dari akun kita sendiri.
-- **Jangan dipotong atau ditutupi.** Domain dan email orang lain di dalam tangkapan **diganti** dengan milik perusahaan kita: domain `garuda.website`, email `dediariko1@gmail.com` (baris akun kedua memakai `dediariko@gmail.com` bila ada dua baris — jangan membuat alamat buatan di domain kita).
+- **Jangan dipotong atau ditutupi.** Domain dan email di dalam tangkapan memakai **nilai contoh yang jelas** (putusan pemilik 1 Des 2026 ~23:47): domain `contoh.com` (URL lengkap `https://www.contoh.com`), email `anda@contoh.com`. Jangan memakai domain/email perusahaan yang asli, jangan pula memakai domain/email orang lain, dan jangan membuat alamat buatan di domain kita. (Pengecualian: pilot GSC post 53641 yang sudah tayang tetap memakai garuda.website + dediariko1@gmail.com — aturan contoh ini berlaku untuk panduan berikutnya.)
 - **Kode/token milik orang lain diganti token contoh yang jelas** (mis. `google-site-verification=CONTOH-TOKEN-ANDA`) — jangan pernah menampilkan kode asli orang lain seolah-olah milik kita.
 - **Jangan membuat alamat/email buatan** di domain perusahaan; nama persona contoh dari sumber (mis. "Camille Walsh", "Example App") boleh dipertahankan karena itu persona contoh, bukan orang nyata.
 - Satu tangkapan per langkah bernomor; alt diawali **"Tangkapan:"** (bukan "Ilustrasi:"), caption deskriptif satu kalimat, tanpa menyebut sumber.
 - **Verifikasi sebelum ditunjukkan ke pemilik:** induk melihat tiap gambar penuh + crop perbesaran 3× pada setiap teks yang diedit dan membacanya — teks hasil edit harus terbaca tepat satu kali, tanpa sisa huruf lama. Ukuran WebP <102.400 B; jejak AI 0 (pemindaian byte independen).
 - **Kejujuran yang wajib diungkap:** angka latar di tangkapan (tanggal, jumlah halaman, data tabel) adalah milik situs sumber, bukan data kita; serpihan UI sumber di pinggiran gambar adalah bawaan tangkapan sumber. Bila satu tangkapan tidak bisa diedit bersih, perbaiki ulang — jangan serahkan hasil cacat.
-- Media dibuat paralel dengan penulisan draf + masa tunggu gate (aturan baku media paralel); paket instal dan instalasi tetap menunggu gate.
+### 5.2 Minimal satu infografis pendukung di bagian penjelasan di luar langkah (putusan pemilik 1 Des 2026 ~23:50)
+
+- Selain tangkapan per langkah, artikel panduan wajib memuat **minimal satu infografis pendukung sesuai topik** di bagian penjelasan lain yang tidak masuk daftar langkah (mis. Sebelum Memutuskan/Sebelum Memulai, pemecahan masalah, cara memastikan berhasil, ringkasan).
+- Infografis mengikuti standar pemilihan jenis infografik (jenis mengikuti pesan: perbandingan → batang/kartu, urutan → garis waktu, dan seterusnya); angka hanya dari sumber terverifikasi dan sumbernya ditulis di grafik; WebP <102.400 B; jejak AI 0.
+- Jangan menduplikasi tangkapan langkah: infografis merangkum, membandingkan, atau menjelaskan — bukan mengulang layar yang sama.
 
 ## 6. Checklist sebelum masuk gate
 
@@ -71,6 +75,7 @@ Pilot: "Cara Daftar Google Search Console: 7 Langkah Anti Gagal" (post 53641) �
 - [ ] Tidak ada kalimat yang dikarang untuk menambal kekosongan fakta.
 - [ ] Aturan paragraf dan awalan lolos (checker + penghitung).
 - [ ] Media mengikuti aturan tangkapan asli yang diedit (§5.1): tiap tangkapan berlabel "Tangkapan:" di alt, caption deskriptif, tanpa sumber; semua teks hasil edit terverifikasi perbesaran 3×.
+- [ ] Minimal satu infografis pendukung sesuai topik di bagian penjelasan di luar langkah (§5.2).
 - [ ] Uji "satu halaman cukup" dilakukan dan dicatat hasilnya di brief.
 
 ## 7. Catatan
