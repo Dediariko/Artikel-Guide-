@@ -13,6 +13,7 @@
 5. **Isi harus benar.** Teks, label, dan angka di dalam ilustrasi harus sesuai fakta terverifikasi. Tidak ada yang dikarang.
 6. **Satu visual per langkah dalam panduan langkah demi langkah.** Setiap langkah bernomor mendapat satu ilustrasi (putusan pemilik 1 Des 2026 ~18:01). Panduan 8 langkah berarti 8 ilustrasi.
 7. **Warna khas situs.** Ilustrasi memakai warna identitas situsnya (putusan pemilik 1 Des 2026 ~18:11, "Untuk bongda, warna khas biru navy dan teal ya"): **Bongda365 — biru navy `#1C1534` + teal `#14B8A6`** (latar gelap navy, aksen teal; putih dan abu netral tetap; warna bendera atau elemen dunia nyata yang digambar dipertahankan apa adanya). Situs lain mengikuti identitasnya masing-masing — bila belum ditetapkan, tanyakan pemilik sebelum memakai warna aksen baru.
+8. **Tanpa latar putih.** Ilustrasi tidak memakai kartu/latar putih (putusan pemilik 1 Des 2026 ~18:34, "Saya kira tidak perlu latar putih itu"): latar berkas ilustrasi transparan, dan caption hanya ada di artikel (satu kalimat di bawah iframe) — bukan di dalam berkas ilustrasi. Dengan begitu tidak ada kotak putih, tidak ada ruang kosong putih, dan caption tidak tampil dua kali.
 
 ## 2. Cara membuat
 
@@ -28,7 +29,7 @@
 - **Format:** HTML mandiri (HTML + CSS saja, tanpa JavaScript berat) atau gambar WebP. HTML diutamakan untuk tiruan layar: teks tetap tajam dan terbaca di HP.
 - **Label:** strip "Ilustrasi" tampil jelas di atas gambar. Label dan caption mengikuti bahasa artikel: situs berbahasa Indonesia → "Ilustrasi", situs berbahasa Inggris → "Illustration".
 - **Caption:** satu kalimat yang menjelaskan apa yang ditunjukkan ilustrasi, dalam bahasa artikel. Caption tidak menyebut sumber.
-- **Ukuran:** gambar WebP di bawah 100 KB. HTML mandiri tidak dibatasi ukuran berkas, tetapi harus ringan.
+- **Ukuran:** gambar WebP di bawah 100 KB (102.400 byte) — kompresi adalah aturan baku (putusan pemilik 1 Des 2026 ~18:50, "Kompres webp ini aturan baku"): turunkan kualitas bertahap 80 → 70 → 60 sampai di bawah ambang; bila kompresi mengorbankan keterbacaan, LAPORKAN ukuran + gambarnya — jangan serahkan di atas ambang diam-diam. HTML mandiri tidak dibatasi ukuran berkas, tetapi harus ringan.
 - **Keterbacaan:** teks terbaca di lebar 360 px (HP) maupun desktop, tanpa overflow horizontal.
 
 ## 4. Checklist sebelum dipakai
@@ -40,6 +41,7 @@
 - [ ] Kolom isian kosong — tanpa data karangan.
 - [ ] Elemen yang belum terverifikasi tidak digambar.
 - [ ] Render diperiksa di 360 px dan desktop — tanpa overflow, semua teks terbaca.
+- [ ] WebP di bawah 102.400 byte (kompresi kualitas 80 → 70 → 60; bila tidak tercapai tanpa mengorbankan keterbacaan, laporkan — jangan serahkan di atas ambang diam-diam).
 - [ ] Catatan kerja menyimpan: referensi yang dipakai, elemen yang terverifikasi + sumbernya, dan elemen yang sengaja tidak dimasukkan beserta alasannya.
 
 ## 5. Catatan
